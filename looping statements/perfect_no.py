@@ -8,6 +8,7 @@ Input: 6
 Factors: 1, 2, 3
 
 Sum = 1 + 2 + 3 = 6
+a perfect number excludes itself.
 """
 n=int(input("enter no: "))
 total=0
