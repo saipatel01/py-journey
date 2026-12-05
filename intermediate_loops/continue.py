@@ -43,6 +43,6 @@ for i in s:
         continue
     else:
         res+=i
-print(res) 
+print(res) #PTO
 
 

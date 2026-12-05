@@ -206,19 +206,19 @@ input=135
 explanation:
 1^1+3^2+5^3=1+9+125=135
 '''
-num = int(input("Enter a number: "))
-temp = num
-sum = 0
-count = len(str(num))
+# num = int(input("Enter a number: "))
+# temp = num
+# sum = 0
+# count = len(str(num))
 
-while num > 0:
-    digit = num % 10
-    sum += digit ** count
-    count -= 1
-    num = num // 10
+# while num > 0:
+#     digit = num % 10
+#     sum += digit ** count
+#     count -= 1
+#     num = num // 10
 
-if temp == sum:
-    print("Disarium Number")
-else:
-    print("Not a Disarium Number")
+# if temp == sum:
+#     print("Disarium Number")
+# else:
+#     print("Not a Disarium Number")
 

@@ -45,11 +45,12 @@ print(d)
 #wap to print all the prime numbers within the range of 1,100
 l=[]
 for num in range(1,101):
-    for i in range(2,num):
-        if num%i==0:
-            break
-    else:
-        l.append(num)
+    if num>1:
+        for i in range(2,num):
+            if num%i==0:
+                break
+        else:
+            l.append(num)
 print(l)
 
 '''[1, 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97]'''
@@ -65,3 +66,8 @@ for word in l:
     if word==res:
         d.append(word)
 print(d)
+"""
+['naman', 'madam', 'malayalam', 'wow', 'mom']
+"""
+
+
