@@ -6,7 +6,7 @@ output=1245
 
 '''
 num=int(input("enter a number: "))
-remove=3
+remove=int(input("enter a number: 3"))
 place=1
 res=0
 while num>0:
